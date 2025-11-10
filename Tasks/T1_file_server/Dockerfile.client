@@ -1,0 +1,4 @@
+FROM ozxx33/fileserver-base
+WORKDIR /app
+COPY client.py /app/
+CMD ["python3", "client.py"]

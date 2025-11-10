@@ -1,0 +1,5 @@
+FROM ozxx33/fileserver-base
+WORKDIR /app
+COPY server.py /app/
+EXPOSE 65432
+CMD ["python3", "server.py"]
